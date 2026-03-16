@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables — NEVER push this
+server/.env
+.env
+
+# Python virtual environment
+ai-service/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build files
+client/build/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

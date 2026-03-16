@@ -1,0 +1,65 @@
+[
+  {
+    "hashtag": "#AIRevolution",
+    "platform": "twitter",
+    "frequency": 92000,
+    "likes": 45000,
+    "comments": 12000,
+    "shares": 18000,
+    "timestamp": "2025-03-16T10:00:00Z"
+  },
+  {
+    "hashtag": "#ClimateAction",
+    "platform": "twitter",
+    "frequency": 78000,
+    "likes": 32000,
+    "comments": 9000,
+    "shares": 14000,
+    "timestamp": "2025-03-16T10:00:00Z"
+  },
+  {
+    "hashtag": "#TechTrends2025",
+    "platform": "youtube",
+    "frequency": 65000,
+    "likes": 28000,
+    "comments": 7000,
+    "shares": 11000,
+    "timestamp": "2025-03-16T10:00:00Z"
+  },
+  {
+    "hashtag": "#StartupLife",
+    "platform": "reddit",
+    "frequency": 54000,
+    "likes": 21000,
+    "comments": 5500,
+    "shares": 8000,
+    "timestamp": "2025-03-16T10:00:00Z"
+  },
+  {
+    "hashtag": "#WebDev",
+    "platform": "twitter",
+    "frequency": 41000,
+    "likes": 18000,
+    "comments": 4200,
+    "shares": 6500,
+    "timestamp": "2025-03-16T10:00:00Z"
+  },
+  {
+    "hashtag": "#QuantumComputing",
+    "platform": "youtube",
+    "frequency": 38000,
+    "likes": 15000,
+    "comments": 3800,
+    "shares": 5900,
+    "timestamp": "2025-03-16T10:00:00Z"
+  },
+  {
+    "hashtag": "#GreenEnergy",
+    "platform": "reddit",
+    "frequency": 35000,
+    "likes": 14000,
+    "comments": 3500,
+    "shares": 5200,
+    "timestamp": "2025-03-16T10:00:00Z"
+  }
+]
