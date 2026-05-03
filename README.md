@@ -152,7 +152,7 @@ MONGO_URI=mongodb+srv://yourUsername:yourPassword@cluster0.xxxxx.mongodb.net/tre
 
 JWT_SECRET=trendai_jwt_secret_key_2025_your_project
 
-PORT=5000
+PORT=5001
 
 AI_SERVICE_URL=http://localhost:8000
 ```
@@ -185,7 +185,7 @@ npm run dev
 
 **You should see:**
 ```
-🚀 Server running on http://localhost:5000
+🚀 Server running on http://localhost:5001
 ✅ MongoDB connected
 ```
 
@@ -262,7 +262,7 @@ npm start
 
 ## 9. API Endpoints Reference
 
-### Authentication (port 5000)
+### Authentication (port 5001)
 
 | Method | Endpoint | Auth Required | Description |
 |--------|---------|--------------|-------------|
@@ -270,7 +270,7 @@ npm start
 | POST | /api/auth/login | No | Login, get JWT token |
 | GET | /api/auth/me | Yes | Get current user profile |
 
-### Trends (port 5000)
+### Trends (port 5001)
 
 | Method | Endpoint | Auth | Description |
 |--------|---------|------|-------------|
@@ -282,7 +282,7 @@ npm start
 | GET | /api/trends/sentiment/:hashtag | Yes | Sentiment score for a hashtag |
 | GET | /api/trends/recommendations | Yes | Content recommendations |
 
-### Reports (port 5000)
+### Reports (port 5001)
 
 | Method | Endpoint | Auth | Description |
 |--------|---------|------|-------------|

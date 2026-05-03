@@ -14,7 +14,7 @@ app = FastAPI(title="TrendAI Microservice", version="1.0.0")
 # Allow requests from Express backend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5000"],
+    allow_origins=["http://localhost:5001"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
